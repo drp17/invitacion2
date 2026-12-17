@@ -12,7 +12,7 @@ let typed=false;function typeMessage(){if(typed)return;typed=true;const el=docum
 /* Botón NO: se encoge, cambia de frase y al final desaparece */
 const yesBtn=document.getElementById('accept');
 const noBtn=document.getElementById('no-btn');
-const NO_LABELS=['NO QUIERO','¿SEGUR@? 🤨','PIÉNSALO BIEN...','ÚLTIMA OPORTUNIDAD 👀','EL MULTIVERSO DICE SÍ 💚'];
+const NO_LABELS=['NO QUIERO','¿SEGURA? 🤨','PIÉNSALO BIEN...','ÚLTIMA OPORTUNIDAD 👀','EL MULTIVERSO DICE SÍ 💚'];
 let noClicks=0;
 const toastEl=document.getElementById('toast');let toastTimer;
 function showToast(t){toastEl.textContent=t;toastEl.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toastEl.classList.remove('show'),2600)}
